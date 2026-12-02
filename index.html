@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Game Portal</title><style>
 *{box-sizing:border-box}body{margin:0;background:#000;color:white;font:16px Arial}iframe{position:fixed;inset:0;width:100%;height:100%;border:0}#overlay{position:fixed;inset:0;z-index:10;display:none;align-items:center;justify-content:center;background:#000d}#panel{width:min(82vw,760px);max-height:90vh;overflow:auto;text-align:center}video,img{display:block;max-width:100%;max-height:65vh;margin:auto}button,a.cta{display:inline-block;padding:12px 24px;border:0;border-radius:8px;background:#e50914;color:white;font:inherit;text-decoration:none;cursor:pointer;margin:8px}button:focus,a:focus{outline:3px solid white}#controls{position:absolute;top:10px;right:10px;display:flex;align-items:center;gap:10px}
-</style></head><body><iframe src="https://amongusenligne.fr/" title="External game website" allowfullscreen></iframe><div id="overlay" role="dialog" aria-label="Advertisement"><div id="controls"><span id="count"></span><button id="close">Close ✕</button></div><div id="panel"></div></div><script>
+</style></head><body><iframe src="https://impostor.io/" title="External game website" allowfullscreen></iframe><div id="overlay" role="dialog" aria-label="Advertisement"><div id="controls"><span id="count"></span><button id="close">Close ✕</button></div><div id="panel"></div></div><script>
 const CONFIG='./designgrap.json';
 const overlay=document.getElementById('overlay'),panel=document.getElementById('panel'),count=document.getElementById('count'),close=document.getElementById('close');
 let config,index=0,timer,clock,visible=false;
